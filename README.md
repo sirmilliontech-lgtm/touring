@@ -373,4 +373,5 @@ Detailed booking data model + Postgres schema and API endpoints for devs.
 
 Technical implementation checklist and vendor brief (RFP-ready).
 
-Convert any of the sample copy into Swahili translations.
+Convert any of the sample copy into Swahili translations.#   t o u r i n g  
+ 
